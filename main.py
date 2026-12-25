@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "At 06:03 the tray had 12 mince pies and 11 relatives, "
-    "so I filled the vacancy before Grandma could assign it to Uncle Rob."
+    "I ate Santa's mince pie. Nice beard, but my Bluetooth says "
+    '"Connected to Dad\'s iPhone."'
 )
 
 
